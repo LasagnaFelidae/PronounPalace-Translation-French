@@ -191,3 +191,79 @@
 
 	:credit:
 		RENREN
+:cryptologist: {inherits :default:}
+	:title:
+		L{"a" if trans}{"e" not trans} Cryptologue
+
+	:name:
+		{"Gregor" not trans}{"Sam" if trans} Sara
+
+	:description:
+		Humain totalement normal.
+		Encode et décode les informations sensibles.
+
+	:spell_description:
+		Chiffreur par décalage versatile.
+
+	:info_title:
+		Info
+
+	:info:
+		Moins de vie de base. Charges changeantes des sorts.
+
+	:sex:
+		{"M" not trans}{"X" if trans}
+
+	:pronouns:
+		céal/elle
+
+	:height:
+		1m65
+
+	:weight:
+		59kg
+
+	:occupation:
+		INNOBURO
+
+	:credit:
+		Rosa D’Vorah
+
+:ex: {inherits :default:}
+	:title:
+		L'Ex
+
+	:name:
+		???
+
+	:description:
+		Sans intérêt.
+		Laisse tomber.
+
+	:spell_description:
+		Éclabousse les tuiles pour randomiser leurs faces.
+
+	:info_title:
+		Info
+
+	:info:
+		3 minutes par tour. Misandre.
+
+	:sex:
+		F
+
+	:pronouns:
+		elle
+
+	:height:
+		???
+
+	:weight:
+		???
+
+	:occupation:
+		???
+
+	:credit:
+		Ash “Cometz” W.
+
