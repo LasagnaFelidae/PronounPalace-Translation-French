@@ -20,7 +20,7 @@
 		Info
 
 	:info:
-		L'expérience par défaut.
+		L"'"expérience par défaut.
 
 	:sex:
 		{"F" if trans}{"H" not trans}
@@ -39,6 +39,7 @@
 
 	:credit:
 		Cadence Petersen
+
 
 :child: {inherits :default:}
 	:title:
@@ -193,7 +194,7 @@
 		RENREN
 :cryptologist: {inherits :default:}
 	:title:
-		L{"a" if trans}{"e" not trans} Cryptologue
+		L{"a" if trans}e Cryptologue
 
 	:name:
 		{"Gregor" not trans}{"Sam" if trans} Sara
@@ -266,4 +267,3 @@
 
 	:credit:
 		Ash “Cometz” W.
-
